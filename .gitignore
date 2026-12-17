@@ -1,0 +1,10 @@
+__pycache__
+config
+docs_src
+dsm
+rendu/Identifiants.docx
+rendu/Identifiants.pdf
+admin_password.txt
+users.txt
+
+.~lock.*
